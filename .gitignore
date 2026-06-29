@@ -1,0 +1,21 @@
+# Ignore ROS 2 build artifacts
+build/
+install/
+log/
+
+# Ignore Python caching and environments
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Ignore large evaluation data files (keeps repo lightweight)
+*.npz
+*.npy
+*.bag
+
+# Ignore the specific 12GB virtual environment inside src
+**/sim_env/
+
+# Ignore python cache folders inside subdirectories
+**/__pycache__/
